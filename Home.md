@@ -1,3 +1,5 @@
+<br><br>Het onderdeel dat van mijn website dat ik toegankelijk gemaakt heb is de social media buttons<br><br>
+
 # All Human - Accessible Website
 
 ## lighthouse controle
